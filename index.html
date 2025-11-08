@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Portafolio de Alejandro</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        .perfil {
+            width: 410px; 
+            height: 410px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-top: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .talent-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .talent-card h3 {
+            color: #002349; 
+            margin-bottom: 10px;
+        }
+
+        .talent-card p {
+            font-size: 15px;
+            color: #002349; 
+            margin-bottom: 15px;
+        }
+
+        .talent-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .talent-gallery img {
+            width: 110px;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .talent-gallery img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="foto.jpg.jpeg" alt="Foto de Alejandro Arriola" class="perfil">
+        <h1> ¡Hey! I am <span class="nombre">Alejandro Arriola</span></h1>
+        <p class="subtitulo">Future Industrial Engineer</p>
+    </header>
+
+    <nav>
+        <a href="#sobre-mi">About me</a>
+        <a href="#proyectos">Proyects</a>
+        <a href="#contacto">Contact</a>
+    </nav>
+
+    <main>
+        <section id="sobre-mi">
+            <h2>About me</h2>
+            <p>I am a young man who seeks self-improvement and success. Every day I try to be a better version of myself. Right now, I am a student striving to excel and I have found my path towards my future: "Being an Industrial Engineer." I am passionate about innovating and being a leader.</p>
+
+            <div class="talent-card">
+                <h3>My Talent</h3>
+                <p>One of my skills is photography, since I use my cellphone to take advantage of its potential and also edit them to create photos with a professional style.</p>
+                <div class="talent-gallery">
+                    <img src="Mi foto.jpeg" alt="My photo">
+                    <img src="Mi foto 1.jpeg" alt="My photo 1">
+                    <img src="Mi foto 2.jpeg" alt="My photo 2">
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos">
+            <h2>My Projects</h2>
+
+            <div class="proyecto-card">
+                <h3>Fashion House </h3>
+                <p>This is my first design project created in Figma — This was my first project in the Supérate Hilasal program. Together with my group, we came up with the idea of a clothing sales website, and it was a success.</p>
+                <iframe 
+                    style="border: 1px solid #ccc; border-radius: 8px;"
+                    width="100%" 
+                    height="450" 
+                    src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/qXQIZRK7zfu2jfprSIWNBF/Fashion-house?node-id=0-1&t=aM2Bjow8mqwD0be6-1" 
+                    allowfullscreen>
+                </iframe>
+                <br>
+                <a href="https://www.figma.com/proto/qXQIZRK7zfu2jfprSIWNBF/Fashion-house?node-id=0-1&t=aM2Bjow8mqwD0be6-1" target="_blank">
+                    <button>🔗 View in Figma</button>
+                </a>
+            </div>
+
+            <div class="proyecto-card">
+                <h3>SEVEN Project </h3>
+                <p>This is another of my web development projects hosted on GitHub — it represents progress in teamwork and design structure.</p>
+                <img src="seven img.jpg" alt="SEVEN Project Preview" style="width:80%; display:block; margin:auto; border-radius:10px; margin-top:10px; border:1px solid #ccc;">
+                <br>
+                <a href="https://github.com/tomasBONILL/SEVEN.git" target="_blank">
+                    <button>💻 View on GitHub</button>
+                </a>
+            </div>
+
+            <div class="proyecto-card">
+                <h3>IonSpark Project </h3>
+                <p>This is a complete web project hosted on GitHub — it shows my progress in front-end and teamwork development.</p>
+                <img src="ionSpark img.jpg" alt="IonSpark Project Preview" style="width:80%; display:block; margin:auto; border-radius:10px; margin-top:10px; border:1px solid #ccc;">
+                <br>
+                <a href="https://github.com/MrAlegria-6/IonSparkProject.git" target="_blank">
+                    <button>💻 View on GitHub</button>
+                </a>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contact</h2>
+            <p><strong>alearriosego@gmail.com</strong></p>
+            <a href="https://www.linkedin.com/in/roberto-alejandro-arriola-galdamez-284393368" target="_blank">LinkedIn</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Alejandro Arriola - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
